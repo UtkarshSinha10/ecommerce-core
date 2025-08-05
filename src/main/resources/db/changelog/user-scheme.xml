@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="01" author="utkarsh">
+
+        <createTable tableName="user">
+            <column name="id" type="int" autoIncrement="true">
+                <constraints nullable="false" primaryKey="true"/>
+            </column>
+            <column name="username" type="varchar(25)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="email" type="varchar(25)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="password" type="varchar(25)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="firstname" type="varchar(25)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="lastname" type="varchar(25)">
+                <constraints nullable="false"/>
+            </column>
+            <column name="role" type="boolean">
+                <constraints nullable="false"/>
+            </column>
+            <column name="updatedDate" type="boolean">
+                <constraints nullable="false"/>
+            </column>
+            <column name="createdDate" type="boolean">
+                <constraints nullable="false"/>
+            </column>
+            <column name="isActive" type="boolean">
+                <constraints nullable="false"/>
+            </column>
+        </createTable>
+
+    </changeSet>
+</databaseChangeLog>
